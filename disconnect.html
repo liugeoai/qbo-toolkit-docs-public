@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Disconnect — QBO Toolkit</title><link rel="stylesheet" href="./_style.css"></head>
+<body><nav><a href="./">Overview</a><a href="./connect.html">Connect</a><a href="./disconnect.html">Disconnect</a><a href="./eula.html">License</a><a href="./privacy.html">Privacy</a></nav>
+<h1>Disconnecting from QuickBooks</h1>
+<p class="sub">How to revoke access and remove stored data.</p>
+<h2>From the tool</h2>
+<pre>python -m qbo auth logout</pre>
+<p>This revokes the authorization with Intuit and deletes the stored tokens from the
+local machine.</p>
+<h2>From QuickBooks</h2>
+<p>You can revoke access at any time without using the tool:</p>
+<ol>
+<li>Sign in to QuickBooks Online.</li>
+<li>Go to <strong>Settings (gear icon) &rarr; Apps</strong>, or visit the
+<a href="https://appcenter.intuit.com/connect/oauth2">Intuit App Center</a>.</li>
+<li>Find this app and choose <strong>Disconnect</strong>.</li>
+</ol>
+<p>Once revoked, the tool can no longer read or write anything until it is authorized
+again.</p>
+<h2>Deleting the local copy</h2>
+<p>All downloaded data lives in the tool&rsquo;s <code>data/</code> directory. Deleting that
+directory removes every stored record, token and log permanently.</p>
+<h2>Contact</h2>
+<p>George Liu &mdash; <a href="mailto:liugeo.ai@gmail.com">liugeo.ai@gmail.com</a></p>
+<footer>QBO Toolkit — a private tool operated by its owner. Not affiliated with or endorsed by Intuit Inc. QuickBooks is a trademark of Intuit Inc.</footer>
+</body></html>
